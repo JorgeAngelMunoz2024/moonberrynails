@@ -11,3 +11,22 @@
 .gallery-grid figcaption span{color:#e77aae;font-size:15px}
 .gallery-note{margin-top:22px;text-align:center;color:#ab8a9b;font:9px var(--mono)}
 @media(max-width:700px){.gallery-body{padding:22px 20px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-notice{line-height:1.5}.desktop-icons{gap:4px}.start-menu{max-height:100%;overflow:auto}}
+@media(max-width:700px){
+  .desktop{height:calc(100dvh - 52px)}
+  .desktop-icon{min-height:56px}
+  .title-bar{height:54px;padding-right:5px}
+  .window-buttons{gap:4px}
+  .window-buttons button{width:44px;height:44px;font-size:23px}
+  .window-buttons .close-button{font-size:25px}
+  .address-bar{height:50px}
+  .address-bar button{min-width:44px;min-height:44px}
+  .primary-button,.secondary-button,.service-select{min-height:44px}
+  .service-select{align-items:center}
+  input,select{height:48px;font-size:16px}
+  .start-list button{min-height:52px}
+  .taskbar{height:52px}
+  .task-buttons{height:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+  .task-buttons::-webkit-scrollbar{display:none}
+  .task-button{flex:0 0 110px;min-height:44px}
+  .start-button{min-height:44px}
+}
