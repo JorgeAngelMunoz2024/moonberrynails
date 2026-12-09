@@ -14,10 +14,12 @@
 @media(max-width:700px){
   .desktop{height:calc(100dvh - 52px)}
   .desktop-icon{min-height:56px}
-  .title-bar{height:54px;padding-right:5px}
+  .title-bar{height:50px;padding-right:5px}
   .window-buttons{gap:4px}
-  .window-buttons button{width:44px;height:44px;font-size:23px}
-  .window-buttons .close-button{font-size:25px}
+  .window-buttons button{position:relative;isolation:isolate;width:44px;height:44px;border:0;background:transparent;box-shadow:none;font-size:18px}
+  .window-buttons button::before{content:"";position:absolute;z-index:-1;inset:5px;border:1px solid #a34a80;border-radius:3px;background:linear-gradient(#fff0fb,#f9a4cd 45%,#da76aa);box-shadow:inset 1px 1px #fff9}
+  .window-buttons .close-button{background:transparent;font-size:20px}
+  .window-buttons .close-button::before{background:linear-gradient(#ffd0de,#f1719d 45%,#c84c7e)}
   .address-bar{height:50px}
   .address-bar button{min-width:44px;min-height:44px}
   .primary-button,.secondary-button,.service-select{min-height:44px}
