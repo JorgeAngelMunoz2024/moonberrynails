@@ -3,25 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#a7d5f4">
+  <meta name="theme-color" content="#171719">
   <title>Moon Berry Nails Desktop ♡</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="icon-chrome" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="#fff"/><stop offset=".25" stop-color="#a1a8b4"/><stop offset=".46" stop-color="#f8fbff"/><stop offset=".5" stop-color="#616976"/><stop offset=".7" stop-color="#c1c8d3"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#737c8a"/>
+      </linearGradient>
+      <symbol id="icon-welcome" viewBox="0 0 64 64">
+        <g fill="url(#icon-chrome)" stroke="#343a44" stroke-width="1.2" stroke-linejoin="round">
+          <path d="M32 3c-3 6-8 7-8 11l4 4v9h-9l-4-4c-4 0-5 5-11 8 6 3 7 8 11 8l4-4h9v12l-4 4c0 4 5 5 8 11 3-6 8-7 8-11l-4-4V35h9l4 4c4 0 5-5 11-8-6-3-7-8-11-8l-4 4h-9v-9l4-4c0-4-5-5-8-11Z"/>
+          <path d="M32 43c-4-5-15-10-15-17 0-7 10-10 15-3 5-7 15-4 15 3 0 7-11 12-15 17Z"/>
+        </g>
+        <path d="M32 36c-3-3-8-6-8-10 0-3 5-3 8 1 3-4 8-4 8-1 0 4-5 7-8 10Z" fill="#171b22"/>
+        <path d="M29 12h6M10 31h9m26 0h9M32 47v8" fill="none" stroke="#f4f7ff" stroke-width="1.3"/>
+      </symbol>
+      <symbol id="icon-services" viewBox="0 0 64 64">
+        <g fill="url(#icon-chrome)" stroke="#343a44" stroke-width="1.3">
+          <path d="m23 5 9-3 9 3-2 19H25Z"/>
+          <path d="M23 23h18l3 6 8 6v20c0 4-9 7-20 7s-20-3-20-7V35l8-6Z"/>
+          <path d="M25 25h14v5H25Z"/>
+        </g>
+        <path d="m29 7 1 14m6-14-1 14M17 38v14" fill="none" stroke="#f6f9ff" stroke-width="1.3"/>
+        <path d="M32 54c-3-4-12-8-12-14 0-6 8-8 12-2 4-6 12-4 12 2 0 6-9 10-12 14Z" fill="#1c212a" stroke="#f2f5fc" stroke-width="1.2"/>
+        <path d="M32 41v9m-4-6h8" stroke="url(#icon-chrome)" stroke-width="2.5"/>
+      </symbol>
+      <symbol id="icon-booking" viewBox="0 0 64 64">
+        <rect x="7" y="10" width="50" height="49" rx="6" fill="url(#icon-chrome)" stroke="#343a44" stroke-width="1.5"/>
+        <path d="M12 25h40v28H12Z" fill="#151a21" stroke="#727d8c"/>
+        <path d="M18 5v13m28-13v13" stroke="#171c24" stroke-width="6" stroke-linecap="round"/>
+        <path d="M18 5v13m28-13v13" stroke="url(#icon-chrome)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 49c-3-4-12-8-12-13 0-6 8-7 12-2 4-5 12-4 12 2 0 5-9 9-12 13Z" fill="url(#icon-chrome)" stroke="#06080c"/>
+        <path d="m13 14 2 3-2 3-2-3Zm38 0 2 3-2 3-2-3Z" fill="#343a44"/>
+      </symbol>
+      <symbol id="icon-gallery" viewBox="0 0 64 64">
+        <path d="m8 6 7 3h34l7-3-2 10v32l2 10-7-3H15l-7 3 2-10V16Z" fill="url(#icon-chrome)" stroke="#343a44" stroke-width="1.3"/>
+        <path d="M16 16h32v32H16Z" fill="#12171e" stroke="#f5f8ff" stroke-width="1.2"/>
+        <path d="m19 44 10-14 7 10 5-6 5 10Z" fill="url(#icon-chrome)"/>
+        <path d="M38 20c-5 1-7 8-2 12-8-1-10-10-4-13Z" fill="url(#icon-chrome)"/>
+        <path d="m9 7 9 10m37-10L45 17M9 57l9-10m37 10L45 47" stroke="#f6f9ff" stroke-width="1.2"/>
+      </symbol>
+      <symbol id="icon-about" viewBox="0 0 64 64">
+        <path d="m5 21 27-16 27 16v34H5Z" fill="url(#icon-chrome)" stroke="#343a44" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="m6 22 26 19 26-19M6 54l17-18m35 18L41 36" fill="none" stroke="#424a58" stroke-width="1.5"/>
+        <path d="M32 49c-3-4-13-9-13-15 0-6 9-9 13-3 4-6 13-3 13 3 0 6-10 11-13 15Z" fill="#171c24" stroke="#f6f9ff" stroke-width="1.2"/>
+        <path d="M32 32v11m-4-7h8" stroke="url(#icon-chrome)" stroke-width="2.5"/>
+        <path d="M10 25v24m44-24v24" stroke="#f6f9ff" stroke-width="1.2"/>
+      </symbol>
+    </defs>
+  </svg>
   <main class="desktop" aria-label="Moon Berry Nails desktop">
-    <div class="wallpaper" aria-hidden="true"><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="wallpaper-sparkle">✧</div></div>
+    <div class="wallpaper" aria-hidden="true">
+      <img class="wallpaper-sticker sticker-orbit" src="public/sticker-orbit.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-chrome" src="public/sticker-chrome.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-dvd" src="public/sticker-dvd.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-cross" src="public/sticker-cross.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-star-girl" src="public/sticker-star-girl-alt.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-lips" src="public/sticker-lips.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-dice" src="public/sticker-dice.webp" alt="" draggable="false">
+      <img class="wallpaper-sticker sticker-cassette" src="public/sticker-cassette.webp" alt="" draggable="false">
+    </div>
 
-    <div class="desktop-brand" aria-hidden="true"><span>☾</span> moon berry nails <small>YOUR LITTLE INTERNET ESCAPE ♡</small></div>
+    <div class="desktop-brand" aria-hidden="true"><span class="chrome-lettering">Moon Berry Nails</span><small>YOUR LITTLE INTERNET ESCAPE ♡</small></div>
     <nav class="desktop-icons" aria-label="Desktop shortcuts">
-      <button class="desktop-icon" data-open="welcome"><span class="icon-art icon-computer">🖥️</span><span>Welcome</span></button>
-      <button class="desktop-icon" data-open="services"><span class="icon-art icon-folder">📁<i>♡</i></span><span>Our services</span></button>
-      <button class="desktop-icon" data-open="booking"><span class="icon-art icon-calendar">🗓️</span><span>Book a set</span></button>
-      <button class="desktop-icon" data-open="gallery"><span class="icon-art">🖼️</span><span>Gallery</span></button>
-      <button class="desktop-icon" data-open="about"><span class="icon-art icon-letter">💌</span><span>About us</span></button>
+      <button class="desktop-icon" data-open="welcome"><svg class="icon-art chrome-icon" aria-hidden="true"><use href="#icon-welcome"/></svg><span>Welcome</span></button>
+      <button class="desktop-icon" data-open="services"><svg class="icon-art chrome-icon" aria-hidden="true"><use href="#icon-services"/></svg><span>Our services</span></button>
+      <button class="desktop-icon" data-open="booking"><svg class="icon-art chrome-icon" aria-hidden="true"><use href="#icon-booking"/></svg><span>Book a set</span></button>
+      <button class="desktop-icon" data-open="gallery"><svg class="icon-art chrome-icon" aria-hidden="true"><use href="#icon-gallery"/></svg><span>Gallery</span></button>
+      <button class="desktop-icon" data-open="about"><svg class="icon-art chrome-icon" aria-hidden="true"><use href="#icon-about"/></svg><span>About us</span></button>
     </nav>
     <div class="desktop-hint">DOUBLE THE CUTE. <span>♡</span> CLICK TO EXPLORE.</div>
 
@@ -105,7 +161,13 @@
 
     <div class="start-menu" id="start-menu" hidden>
       <div class="start-heading"><span class="start-avatar">☾</span><div>moon berry nails <small>YOUR HAPPY PLACE ♡</small></div></div>
-      <div class="start-list"><button data-open="welcome"><span>🖥️</span><div><strong>Welcome</strong><small>Start here, pretty</small></div></button><button data-open="services"><span>📁</span><div><strong>Our services</strong><small>Find your next set</small></div></button><button data-open="booking"><span>🗓️</span><div><strong>Book a set</strong><small>A little time for you</small></div></button><button data-open="gallery"><span>🖼️</span><div><strong>Gallery</strong><small>A little nail inspiration</small></div></button><button data-open="about"><span>💌</span><div><strong>About us</strong><small>A little note for you</small></div></button></div>
+      <div class="start-list">
+        <button data-open="welcome"><svg class="chrome-icon" aria-hidden="true"><use href="#icon-welcome"/></svg><div><strong>Welcome</strong><small>Start here, pretty</small></div></button>
+        <button data-open="services"><svg class="chrome-icon" aria-hidden="true"><use href="#icon-services"/></svg><div><strong>Our services</strong><small>Find your next set</small></div></button>
+        <button data-open="booking"><svg class="chrome-icon" aria-hidden="true"><use href="#icon-booking"/></svg><div><strong>Book a set</strong><small>A little time for you</small></div></button>
+        <button data-open="gallery"><svg class="chrome-icon" aria-hidden="true"><use href="#icon-gallery"/></svg><div><strong>Gallery</strong><small>A little nail inspiration</small></div></button>
+        <button data-open="about"><svg class="chrome-icon" aria-hidden="true"><use href="#icon-about"/></svg><div><strong>About us</strong><small>A little note for you</small></div></button>
+      </div>
       <div class="start-footer">made with love &amp; a little glitter ✨</div>
     </div>
   </main>

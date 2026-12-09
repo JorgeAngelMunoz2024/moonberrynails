@@ -13,7 +13,13 @@ function renderTaskbar() {
     const button = document.createElement('button');
     button.className = 'task-button';
     button.classList.toggle('active', appWindow === activeWindow && !appWindow.hidden);
-    button.textContent = `${appWindow.dataset.icon}  ${appWindow.dataset.label}`;
+    const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    icon.classList.add('chrome-icon');
+    icon.setAttribute('aria-hidden', 'true');
+    const symbol = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    symbol.setAttribute('href', `#icon-${appWindow.id}`);
+    icon.append(symbol);
+    button.append(icon, document.createTextNode(appWindow.dataset.label));
     button.setAttribute('aria-label', `${appWindow.hidden ? 'Restore' : 'Show'} ${appWindow.dataset.label}`);
     button.addEventListener('click', () => {
       if (appWindow === activeWindow && !appWindow.hidden) {
