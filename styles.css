@@ -30,3 +30,7 @@
   .task-button{flex:0 0 110px;min-height:44px}
   .start-button{min-height:44px}
 }
+@media(max-width:700px) and (hover:none){
+  .title-bar{touch-action:manipulation;cursor:default}
+  .window-buttons button:hover{filter:none}
+}

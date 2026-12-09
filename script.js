@@ -62,7 +62,9 @@ document.querySelectorAll('[data-open]').forEach((button) => {
 });
 
 windows.forEach((appWindow) => {
-  appWindow.addEventListener('pointerdown', () => focusWindow(appWindow));
+  appWindow.addEventListener('pointerdown', () => {
+    if (activeWindow !== appWindow) focusWindow(appWindow);
+  });
   appWindow.addEventListener('focusin', () => {
     if (activeWindow !== appWindow) focusWindow(appWindow);
   });
